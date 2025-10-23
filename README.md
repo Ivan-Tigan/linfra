@@ -11,9 +11,6 @@ Simple, declarative infrastructure deployment. Define your servers, projects, an
 - 🐳 **Docker Compose** - Automatic container orchestration
 - 📦 **File Management** - Deploy configs, env files, and more
 - ⚡ **Parallel Deployment** - Deploy multiple projects simultaneously
-- 🔐 **SSH Authentication** - Password or key-based auth
-- 📊 **Live Status Display** - Real-time deployment progress
-- 🛠️ **Auto-Install** - Automatically installs Docker if missing
 
 ## Quick Start
 
@@ -64,11 +61,13 @@ Create `infrastructure.xml`:
     <project
         repository="github.com/Ivan-Tigan/linfra-caddy"
         folder="~/caddy">
+
         <file path="Caddyfile">
         app.example.com {
             reverse_proxy localhost:3000
         }
         </file>
+
     </project>
     <!-- Deploy from Git repository -->
     <project
@@ -76,10 +75,12 @@ Create `infrastructure.xml`:
         branch="main"
         folder="~/app"
         namespace="myapp">
+
         <file path=".env">
         DATABASE_URL=postgresql://localhost/db
         API_KEY=secret123
         </file>
+
     </project>
 </server>
 ```
@@ -139,7 +140,6 @@ file content here
    - Clone/pull Git repo (if specified)
    - Write files
    - Run `docker compose up -d --build --pull always`
-4. **Monitor** - Live status updates in terminal
 
 ## Requirements
 
@@ -149,6 +149,4 @@ file content here
 
 ## License
 
-## Contributing
-
-PRs welcome! Please open an issue first for major changes.
+AGPL-3.0
