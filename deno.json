@@ -1,14 +1,9 @@
 {
   "name": "@linfra/cli",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "tasks": {
-    "dev": "deno run --allow-all main.ts",
-    "build": "deno compile --allow-all --output=linfra main.ts"
-  },
-  "imports": {
-    "@std/path": "jsr:@std/path@^1.0.0",
-    "@std/fs": "jsr:@std/fs@^1.0.0",
-    "@std/cli": "jsr:@std/cli@^1.0.0"
+    "dev": "deno run --allow-all linfra.ts",
+    "build": "deno compile --allow-all --output=linfra linfra.ts"
   },
   "fmt": {
     "useTabs": false,

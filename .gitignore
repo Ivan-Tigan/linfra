@@ -1,0 +1,28 @@
+# Deno
+deno.lock
+
+# Build outputs
+linfra
+releases/
+
+# Dependencies
+node_modules/
+.deno/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test files
+*.test.ts
+test/
